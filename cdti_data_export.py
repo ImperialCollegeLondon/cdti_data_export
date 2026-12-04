@@ -762,6 +762,8 @@ def adjust_b_val_and_dir(
 
     n_entries, _ = data.shape
 
+    data["b_value"] = data["b_value"].astype(float)
+
     # copy the b-values to another column to save the original prescribed
     # b-value
     data["b_value_original"] = data["b_value"]
